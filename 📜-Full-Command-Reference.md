@@ -44,3 +44,20 @@ Cleans all messages in the current channel matching the given parameters. See [C
 Creates a temporary voice channel, moves the provided users into it, and then deletes the channel, effectively kicking them from voice.
 
 !voicemove [channel]
+
+📜 Music Commands
+
+!join
+Makes the bot join the voice channel in which the author is present.
+
+!play [url]
+Makes the bot play the music.
+
+!pause
+Makes the bot pause the music.
+
+!resume
+Makes the bot resume the paused music.
+
+!disconnect
+Makes the bot leave the voice channel in which the author is present.
