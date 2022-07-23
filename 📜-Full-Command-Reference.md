@@ -10,9 +10,6 @@ Provides Vortex's invite link. If you are having trouble inviting Vortex, make s
 !ping
 Checks Vortex's latency.
 
-!roleinfo <role>
-Shows information about a role.
-
 !serverinfo
 Shows information about the server this command is used in.
 
@@ -31,19 +28,11 @@ Bans all of the provided users (or user IDs). If a length of time is included, t
 !softban <@users or user IDs...> [reason]
 Bans and then immediately unbans all the provided users. This is useful to simultaneously kick a user and clean all of their recent messages. If a reason is included, that reason is used in the audit log and moderation log.
 
-!silentban <@users or user IDs...> [time] [reason]
-Identical to >>ban, but no messages will be deleted
-
 !unban <@users or user IDs...> [reason]
 Unbans users.
 
 !clean <parameters>
 Cleans all messages in the current channel matching the given parameters. See [Cleaning Messages](https://github.com/jagrosh/Vortex/wiki/Cleaning-Messages) for more detailed information about this command.
-
-!voicekick <@users or user IDs...>
-Creates a temporary voice channel, moves the provided users into it, and then deletes the channel, effectively kicking them from voice.
-
-!voicemove [channel]
 
 📜 Music Commands
 
